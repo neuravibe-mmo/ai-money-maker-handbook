@@ -12,6 +12,9 @@ skill.md
 agent.md
 
 # Distribution / packaging
+.env
+.backup_original/
+.translate_cache.json
 .Python
 build/
 develop-eggs/

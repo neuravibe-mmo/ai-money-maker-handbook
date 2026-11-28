@@ -1,5 +1,9 @@
 # ai-money-maker
 
+[Tiếng Việt](README.md) | [English](README_en.md) | [简体中文](README_zh.md) | [日本語](README_jp.md) | [한국어](README_kr.md)
+
+---
+
 ## 기여 방법
 AI를 사용해 돈을 버는 사례(기사, 웹사이트, 블로그, 트윗 등)를 기여해주시면 환영합니다.
 ## AI 부업 수익 정보 모음

@@ -1,5 +1,9 @@
 # ai-money-maker
 
+[Tiếng Việt](README.md) | [English](README_en.md) | [简体中文](README_zh.md) | [日本語](README_jp.md) | [한국어](README_kr.md)
+
+---
+
 ## How to Contribute
 We welcome everyone to share examples of making money with AI, including articles, websites, blogs, tweets, and more.
 ## AI Side Hustle Earnings Collection
